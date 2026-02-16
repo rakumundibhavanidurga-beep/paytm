@@ -1,0 +1,392 @@
+*{
+    font-family:sans-serif;
+    margin:1%
+   
+}
+.navbar{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    margin-left: 3%;
+    margin-top: 2%;
+}
+.navbar a{
+    text-decoration: none;
+    color: black;
+    font-weight: 600;
+
+}
+.btn{
+    float: right;
+    background-color: rgba(0, 41, 112);
+    border-radius: 50px;
+    color: white;
+     display: flex;
+    flex-direction: row;
+    align-items: center; 
+}
+.two{
+    background-color: rgba(247, 249, 252);
+    width: 100vw;
+}
+.q{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+.three{
+    display: flex;
+    flex-direction: row;
+    font-weight: 600;
+    font-size: small;
+}
+.w{
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    color: black;
+    padding: 10px;
+}
+.four{
+    padding: 15px;
+    /* border: 1px solid rgb(152, 49, 49); */
+    border-radius: 10px;
+    /* margin-left: 7%;
+    margin-right: 30%; */
+    background-color: white;
+}
+.five{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+.six{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+
+}
+.seven{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    /* margin-left:1% ; */
+}
+.e{
+    border-radius: 20px;
+}
+.first{
+    background-color: rgba(232, 248, 253);
+    width: 100vw;
+    padding: 2%;
+   
+}
+.r{
+    display: flex;
+    flex-direction: column;
+    color: black;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: small;
+}
+.t{
+    display: flex;
+    flex-direction: row;
+    margin-left: 13%;
+}
+.img{
+    margin-left: 47%;
+}
+.sec{
+    background-color: white;
+    margin-left: 12%;
+    margin-right: 12%;
+    border-radius: 50px;
+    
+}
+.y{
+
+    padding: 1%;
+    font-size: small;
+    font-weight: 600;
+}
+.u{
+    text-decoration: none;
+    color: black;
+    /* font-size: small; */
+    font-weight: 500;
+    display: flex;
+    flex-direction: column;
+}
+.uu{
+    text-decoration: none;
+    color: black;
+    /* font-size: small; */
+    font-weight: 500;
+    display: flex;
+    flex-direction: row;
+}
+.v{
+    text-decoration: none;
+    color: black;
+    border-left: 1px solid rgba(229, 229, 229);
+    padding: 1%;
+    font-weight: 500;
+    display: flex;
+    flex-direction: column;
+}
+
+.i{
+    color: rgba(90, 212, 247);
+    
+}
+.btn1{
+    border-radius: 30px;
+    color: white;
+    background-color: rgba(0, 186, 242);
+    padding: 2%;
+    float: right;
+    font-size: medium;
+}
+.third{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    
+}
+.p{
+    display: flex;
+    flex-direction: row;
+    text-decoration: none;
+    font-size: smaller;
+    color: rgb(10, 121, 69);
+
+}
+.d{
+    display: flex;
+    flex-direction: column;
+    padding: 1%;
+}
+.f{
+    border-radius: 50px;
+    border: 1px solid rgba(229, 229, 229);
+    width: 130px;
+    background-color: white;
+    padding: 3%;
+
+}
+.fifth{
+    display: flex;
+    flex-direction: row;
+}
+.sixth{
+    background-color: rgba(247, 249, 252);
+    width: 100vw;
+    padding: 2%;
+   
+}
+
+.z h1{
+    font-weight: 600;
+}
+.x{
+    color: aqua;
+}
+.z p{
+    font-size: large;
+    font-weight: 540;
+}
+.c{
+     display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+     background-color: white;
+    margin-left: 12%;
+    margin-right: 12%;
+    border-radius: 50px;
+}
+.z{
+    padding-top: 8%;
+    padding-left: 8%;
+}
+.g{
+    border-radius: 50px;
+    text-decoration: none;
+    display: flex;
+    flex-direction: row;
+    color: white;
+    background-color: rgba(0, 161, 248);
+    margin-left: 12%;
+    margin-right: 12%;
+    font-weight: bold;
+    font-size: medium;
+    align-items: center;
+}
+.g button{
+    /* float: right; */
+    background-color: rgba(0, 161, 248);
+    border: 1px solid white;
+    border-radius: 50px;
+    margin-left: 25%;
+    color: white;
+    padding: 1%;
+}
+.h{
+    background-color: rgba(226, 240, 253);
+    padding: 2%;
+    margin-left: 12%;
+    /* margin-right: 50%; */ 
+    border-radius: 50px;
+}
+.h p{
+    font-size: large;
+    font-weight: 500;
+}
+.l button{
+    border: 1px solid blue;
+    border-radius: 50px;
+    background-color: rgba(226, 240, 253);
+    
+}
+.l{
+    display: flex;
+    flex-direction: row;
+}
+.ff{
+    background-color: rgba(226, 240, 253);
+    padding: 2%;
+    margin-right: 12%;
+    border-radius: 50px;
+}
+.ff button{
+    border: 1px solid blue;
+    border-radius: 50px;
+    background-color: rgba(226, 240, 253);
+
+}
+.ff p{
+    font-size: large;
+    font-weight: 500;
+}
+.aa{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+.ss{
+    margin-left: 12%;
+    margin-right: 12%;
+    background-color: white;
+    border-radius: 50px;
+    padding: 2%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+.zz{
+    display: flex;
+    flex-direction: column;
+    padding: 2%;
+    width: 70%;
+}
+.zz h1{
+    font-weight: bold;
+    color: rgba(0, 186, 242);
+}
+.zz p{
+    font-size: medium;
+    font-weight: 600;
+}
+.zz button{
+    width: 35%;
+    padding: 1%;
+    border-radius: 50px;
+    background-color: rgba(0, 41, 112);
+    color: white;
+    text-align: center;
+}
+.zz small{
+    font-size: xx-small;
+    font-weight: 500;
+   color: rgb(62, 62, 64);
+}
+.zz a{
+    text-decoration: none;
+}
+.ww{
+    margin-left: 12%;
+    margin-top: 0%;
+}
+.zx{
+    margin-left: 12%;
+    margin-right: 12%;
+    border-radius: 50px;
+    background-color: white;
+    /* padding: 2%; */
+    display: flex;
+    flex-direction: column;
+    width: 70%;
+}
+.zx p{
+    font-size:45px;
+    font-weight: 700;
+    margin-left: 2%;
+}
+.qq{
+    color: rgba(36, 187, 242);
+    margin-left: 2%;
+}
+.zx span{
+    font-size: 23px;
+    font-weight: 530;
+    margin-left: 2%;
+
+}
+.zx button{
+    border-radius: 50px;
+    width: 35%;
+    background-color:rgba(0, 41, 112) ;
+    color: white;
+    padding: 1%;
+    margin-left: 2%;
+}
+.content{
+    background-color: white;
+
+}
+.jj{
+    display: flex;
+    flex-direction: row;
+    padding: 0%;
+    margin-left: 15%;
+}
+.line{
+    border-bottom: 1px solid gray;
+    flex-grow: 3;
+    margin-right: 4%;
+}
+.bb{
+    margin-left: 14%;
+    display: flex;
+    flex-direction: row;
+}
+.as{
+    display: flex;
+    flex-direction: row;
+}
+.df{
+    margin-left: 60%;
+}
+.hj{
+    width: 100vw;
+    height: 2%;
+    background-color: rgba(0, 186, 242);
+}
+.jk{
+    border-width: 2%;
+    width: 100vw;
+    height: 2%;
+    background-color: rgba(0, 41, 112);
+}
